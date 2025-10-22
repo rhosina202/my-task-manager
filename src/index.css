@@ -1,0 +1,13 @@
+
+body {
+  font-family: cursive;
+  background-color: #77e0f3;
+}
+button {
+  cursor: pointer;
+  padding: 6px 10px;
+}
+input {
+  padding: 6px;
+  margin-right: 6px;
+}
